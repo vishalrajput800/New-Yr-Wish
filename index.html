@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120b20" />
+  <title>Our Little Universe ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <nav class="nav"><a class="brand" href="#">♡ OUR LITTLE UNIVERSE</a><span>Made with love, just for you</span></nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> A little surprise for my favourite person</div>
+      <p class="tiny">TO MY FOREVER FAVOURITE</p>
+      <h1>Happy New Year,<br><em id="herNameTop">My Love</em> ✨</h1>
+      <p class="intro">A new year, a thousand new memories to make… and one person I want beside me through it all.</p>
+      <div class="countdown" aria-label="New year countdown">
+        <div><strong id="days">00</strong><small>DAYS</small></div>
+        <div><strong id="hours">00</strong><small>HOURS</small></div>
+        <div><strong id="minutes">00</strong><small>MINUTES</small></div>
+        <div><strong id="seconds">00</strong><small>SECONDS</small></div>
+      </div>
+      <a class="primary-btn" href="#letter">Open your surprise <span>♡</span></a>
+      <div class="scroll-note">SCROLL A LITTLE <span>↓</span></div>
+    </section>
+
+    <section class="section memories" id="memories">
+      <p class="section-kicker">THE BEST PART OF MY STORY</p>
+      <h2>Little moments, <em>big feelings.</em></h2>
+      <p class="section-copy">Every picture holds a memory. Every memory reminds me how lucky I am.</p>
+      <div class="photo-grid">
+        <figure class="photo-card photo-tall"><img src="assets/our-photo-1.jpg" alt="Our favourite memory"><figcaption>My favourite view ❤️</figcaption></figure>
+        <figure class="photo-card"><img src="assets/our-photo-2.jpg" alt="A happy moment together"><figcaption>That smile of yours</figcaption></figure>
+        <figure class="photo-card"><img src="assets/our-photo-3.jpg" alt="A special moment"><figcaption>A moment to keep</figcaption></figure>
+      </div>
+      <p class="photo-tip">📸 Replace the 3 sample photo files inside the <b>assets</b> folder with your own photos. Keep the same filenames.</p>
+    </section>
+
+    <section class="poem-section">
+      <div class="poem-card">
+        <div class="sparkle">✦</div>
+        <p class="section-kicker">A FEW WORDS, FROM MY HEART</p>
+        <h2>For <em id="herNamePoem">you</em>, always.</h2>
+        <div class="poem" id="poem">
+          Naye saal ki pehli dua mein tera naam rahe,<br>
+          Har subah teri hansi, har shaam tere naam rahe.<br><br>
+          Raaste chahe naye hon, mausam chahe badalte rahein,<br>
+          Mere har aane wale kal mein bas tera saath rahe. ❤️
+        </div>
+        <div class="poem-sign">— Yours, <span id="myNameSign">Your Person</span></div>
+      </div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <p class="section-kicker">ONE LAST THING…</p>
+      <h2>A letter for <em id="herNameLetter">my love</em></h2>
+      <div class="letter">
+        <p>Hey <b id="herNameLetter2">beautiful</b>,</p>
+        <p>Before this year begins, I just want to tell you that you make ordinary days feel special. Thank you for being you, for the smiles, the talks, the silly moments, and all the memories we have made.</p>
+        <p>I don't know exactly what the new year will bring, but I know what I wish for: more laughter with you, more little adventures, more photos, more reasons to smile, and a love that keeps growing.</p>
+        <p>May this year bring you peace, success, good health, and everything your heart quietly wishes for. And whenever life gets difficult, I hope you remember that you have someone who is always cheering for you.</p>
+        <p class="letter-end">Happy New Year, meri jaan. ❤️</p>
+        <p class="signature">With all my love,<br><span id="myNameLetter">Your Person</span> ♡</p>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="big-heart">♥</div>
+      <p class="section-kicker">NEW YEAR. SAME US. MORE LOVE.</p>
+      <h2>Here's to <em>our next chapter.</em></h2>
+      <p>Whatever the year holds, my favourite place is still somewhere beside you.</p>
+      <button class="primary-btn" id="celebrateBtn">Make a little magic ✨</button>
+      <div class="footer">Made specially for <span id="herNameFooter">you</span> · 2027</div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
